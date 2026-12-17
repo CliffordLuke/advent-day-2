@@ -1,0 +1,45 @@
+[gd_scene format=3 uid="uid://dygnnuh2ac137"]
+
+[ext_resource type="Script" uid="uid://bjp5ddiy3mcnv" path="res://scenes/icicles.gd" id="1_ea8q7"]
+[ext_resource type="Texture2D" uid="uid://e7h7vgxur1t4" path="res://assets/gifttower.png" id="2_ea8q7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4jrh0"]
+size = Vector2(73, 2357)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_046ir"]
+size = Vector2(10, 200)
+
+[node name="Icicles" type="Node2D" unique_id=436152342]
+script = ExtResource("1_ea8q7")
+
+[node name="TopIcicle" type="StaticBody2D" parent="." unique_id=1461493472]
+position = Vector2(0, -310)
+
+[node name="Sprite2D" type="Sprite2D" parent="TopIcicle" unique_id=1741467664]
+texture = ExtResource("2_ea8q7")
+flip_v = true
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="TopIcicle" unique_id=1947497162]
+scale = Vector2(1, 1.04)
+polygon = PackedVector2Array(-47, -181, 51, -190, 15, 177, -13, 178)
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="TopIcicle" unique_id=1471316842]
+position = Vector2(2.5, -1351.5)
+shape = SubResource("RectangleShape2D_4jrh0")
+
+[node name="BottomIcicle" type="StaticBody2D" parent="." unique_id=1459695170]
+position = Vector2(0, 310)
+
+[node name="Sprite2D" type="Sprite2D" parent="BottomIcicle" unique_id=108157219]
+texture = ExtResource("2_ea8q7")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="BottomIcicle" unique_id=1474564696]
+scale = Vector2(1, -1.04)
+polygon = PackedVector2Array(-47, -181, 51, -190, 15, 177, -13, 178)
+
+[node name="ScoreZone" type="Area2D" parent="." unique_id=25864460]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ScoreZone" unique_id=1588226284]
+shape = SubResource("RectangleShape2D_046ir")
+
+[connection signal="body_entered" from="ScoreZone" to="." method="_on_score_zone_body_entered"]

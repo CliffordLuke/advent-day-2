@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://dgmvgxs4mkxqg"]
+
+[ext_resource type="Texture2D" uid="uid://bvl7bj7ywc1pw" path="res://assets/owl.png" id="1_3vyb7"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_g2els"]
+radius = 26.019224
+
+[node name="Player" type="CharacterBody2D" unique_id=911976704]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=266112648]
+position = Vector2(-10, 9)
+scale = Vector2(1.5078125, 1.5078125)
+texture = ExtResource("1_3vyb7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1350648153]
+shape = SubResource("CircleShape2D_g2els")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1532050901]
+offset = Vector2(300, 0)
+limit_top = 0
+limit_bottom = 640
