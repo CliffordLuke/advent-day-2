@@ -1,4 +1,4 @@
-#AdventDay2
+# AdventDay2
 
 Hello, This is made for Day 2 of Hack Club's Advent.
 
