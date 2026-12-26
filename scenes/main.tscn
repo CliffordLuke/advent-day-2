@@ -1,6 +1,6 @@
 [gd_scene format=4 uid="uid://bb1omgj5xwgxh"]
 
-[ext_resource type="Script" uid="uid://bgkg3vjteiwna" path="res://scenes/main.gd" id="1_jyhfs"]
+[ext_resource type="Script" uid="uid://bgkg3vjteiwna" path="res://scripts/main.gd" id="1_jyhfs"]
 [ext_resource type="PackedScene" uid="uid://dgmvgxs4mkxqg" path="res://scenes/player.tscn" id="1_sugp2"]
 [ext_resource type="Script" uid="uid://docjy2dm5gkqa" path="res://scripts/player.gd" id="2_jyhfs"]
 [ext_resource type="Texture2D" uid="uid://bh653ejf5xnf3" path="res://assets/LLLL.png" id="4_jyhfs"]
@@ -12,21 +12,9 @@ size = Vector2(3000, 64)
 texture = ExtResource("4_jyhfs")
 texture_region_size = Vector2i(128, 128)
 0:0/0 = 0
-0:1/0 = 0
 1:0/0 = 0
-1:1/0 = 0
 2:0/0 = 0
-2:1/0 = 0
 3:0/0 = 0
-3:1/0 = 0
-4:0/0 = 0
-4:1/0 = 0
-5:0/0 = 0
-5:1/0 = 0
-6:0/0 = 0
-6:1/0 = 0
-7:0/0 = 0
-7:1/0 = 0
 
 [sub_resource type="TileSet" id="TileSet_d13my"]
 tile_size = Vector2i(64, 64)
@@ -65,7 +53,7 @@ repeat_size = Vector2(1152, 0)
 repeat_times = 3
 
 [node name="TileMapLayer" type="TileMapLayer" parent="Parallax2D" unique_id=411882262]
-tile_map_data = PackedByteArray("AAAAAAkACgAAAAAAAAACAAkACgABAAAAAAAEAAkACgACAAAAAAAGAAkACgADAAAAAAAIAAkACgAAAAAAAAAKAAkACgAAAAAAAAAMAAkACgAAAAAAAAAOAAkACgADAAAAAAAQAAkACgADAAAAAAA=")
+tile_map_data = PackedByteArray("AAD8/wkACgACAAAAAAD+/wkACgADAAAAAAAAAAkACgACAAAAAAACAAkACgACAAAAAAAEAAkACgABAAAAAAAGAAkACgADAAAAAAAIAAkACgACAAAAAAAKAAkACgABAAAAAAAMAAkACgACAAAAAAA=")
 tile_set = SubResource("TileSet_d13my")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=617695106]

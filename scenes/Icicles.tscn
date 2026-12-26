@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dygnnuh2ac137"]
 
-[ext_resource type="Script" uid="uid://bjp5ddiy3mcnv" path="res://scenes/icicles.gd" id="1_ea8q7"]
+[ext_resource type="Script" uid="uid://bjp5ddiy3mcnv" path="res://scripts/icicles.gd" id="1_ea8q7"]
 [ext_resource type="Texture2D" uid="uid://e7h7vgxur1t4" path="res://assets/gifttower.png" id="2_ea8q7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_4jrh0"]
